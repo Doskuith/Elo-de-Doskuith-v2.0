@@ -1,0 +1,407 @@
+{
+  "guilds": {
+    "1538546373538877470": {
+      "channels": {
+        "init": "1538546614560366652",
+        "info_chat": "1538546615495696504",
+        "submit": "1538546616376754186",
+        "game_announcement": "1538546617223876708",
+        "bans": "1538546618100490260",
+        "queue": "1538546619073429626"
+      },
+      "categoryId": "1538546613503664288",
+      "adminRoleId": "1538546612463206550",
+      "queueMessage": {
+        "channelId": "1538546619073429626",
+        "messageId": "1538549249703411844"
+      },
+      "nextGameId": 1,
+      "players": {
+        "1280295562708521001": {
+          "userId": "1280295562708521001",
+          "name": "dosk",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false
+        },
+        "1538406788645392454": {
+          "userId": "1538406788645392454",
+          "name": "1538406788645392454",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false
+        }
+      },
+      "queue": [
+        {
+          "userId": "1538406788645392454",
+          "joinedAt": 1786888541095
+        },
+        {
+          "userId": "1280295562708521001",
+          "joinedAt": 1786888877783
+        }
+      ],
+      "games": {},
+      "bans": {}
+    },
+    "1538549402619088978": {
+      "channels": {
+        "init": "1538549523675222116",
+        "info_chat": "1538549524656685107",
+        "submit": "1538549525634097262",
+        "game_announcement": "1538549526569427054",
+        "bans": "1538549527915794443",
+        "queue": "1538549528666312836"
+      },
+      "categoryId": "1538549522551279687",
+      "adminRoleId": "1538549510442319952",
+      "queueMessage": {
+        "channelId": "1538549528666312836",
+        "messageId": "1538549529899573289"
+      },
+      "nextGameId": 1,
+      "players": {
+        "1280295562708521001": {
+          "userId": "1280295562708521001",
+          "name": "Doskuith",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false
+        }
+      },
+      "queue": [
+        {
+          "userId": "1280295562708521001",
+          "joinedAt": 1786889200173
+        }
+      ],
+      "games": {},
+      "bans": {}
+    },
+    "1532141785596563606": {
+      "channels": {
+        "init": "1538601628699987998",
+        "info_chat": "1538601630012936242",
+        "submit": "1538601630868443136",
+        "game_announcement": "1538601631824871535",
+        "bans": "1538601632789696623",
+        "queue": "1538601633921892382"
+      },
+      "categoryId": "1538601627517321266",
+      "adminRoleId": "1532179119603974376",
+      "queueMessage": {
+        "channelId": "1538601633921892382",
+        "messageId": "1538625543090741359"
+      },
+      "nextGameId": 1,
+      "reusableGameIds": [],
+      "players": {
+        "1280295562708521001": {
+          "userId": "1280295562708521001",
+          "name": "Doskuith",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false,
+          "since": 1786901661927,
+          "dmTagDisabled": true
+        },
+        "979468369017323531": {
+          "userId": "979468369017323531",
+          "name": "P7Surx",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false,
+          "since": 1786902287338
+        },
+        "455138119910686720": {
+          "userId": "455138119910686720",
+          "name": "ziha",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false,
+          "since": 1786903116037
+        },
+        "494589755586248716": {
+          "userId": "494589755586248716",
+          "name": "Zar",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false,
+          "since": 1786903175412
+        },
+        "1089735569657045102": {
+          "userId": "1089735569657045102",
+          "name": "Kendal UwU",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false,
+          "since": 1786904904688
+        }
+      },
+      "queue": [],
+      "games": {},
+      "bans": {},
+      "captainBlacklist": {}
+    },
+    "1486030683187974155": {
+      "channels": {
+        "init": "1538632636744867900",
+        "info_chat": "1538632637810483210",
+        "submit": "1538632638854725683",
+        "game_announcement": "1538632639844454533",
+        "bans": "1538632641371185202",
+        "queue": "1538632642830798878"
+      },
+      "categoryId": "1538632635629178980",
+      "adminRoleId": "1538632634379538563",
+      "queueMessage": {
+        "channelId": "1538632642830798878",
+        "messageId": "1538638456824012861"
+      },
+      "nextGameId": 2,
+      "reusableGameIds": [
+        1
+      ],
+      "players": {
+        "1280295562708521001": {
+          "userId": "1280295562708521001",
+          "name": "Doskuith",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false,
+          "since": 1786909176080,
+          "dmTagDisabled": true
+        },
+        "1101771626409889843": {
+          "userId": "1101771626409889843",
+          "name": "nekrd",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false,
+          "since": 1786910145927
+        },
+        "685644330844815375": {
+          "userId": "685644330844815375",
+          "name": ".anayita",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false,
+          "since": 1786910157322
+        },
+        "810644194498314324": {
+          "userId": "810644194498314324",
+          "name": "lu1s7272",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false,
+          "since": 1786910160291
+        },
+        "1405043406287274014": {
+          "userId": "1405043406287274014",
+          "name": "latapop",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false,
+          "since": 1786910171044
+        },
+        "1400879525071556671": {
+          "userId": "1400879525071556671",
+          "name": "r9",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false,
+          "since": 1786910173779
+        },
+        "996598080206016562": {
+          "userId": "996598080206016562",
+          "name": "Bered",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false,
+          "since": 1786910185260
+        },
+        "1454358891998744706": {
+          "userId": "1454358891998744706",
+          "name": "piyi",
+          "elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "gamesPlayed": 0,
+          "streak": 0,
+          "bestStreak": 0,
+          "worstStreak": 0,
+          "bestElo": 0,
+          "worstElo": 0,
+          "firstGamePlayed": false,
+          "since": 1786910192192
+        }
+      },
+      "queue": [],
+      "games": {
+        "1": {
+          "id": 1,
+          "status": "cancelled",
+          "captain1": "1454358891998744706",
+          "captain2": "996598080206016562",
+          "team1": [
+            "1454358891998744706"
+          ],
+          "team2": [
+            "996598080206016562"
+          ],
+          "remainingPlayers": [
+            "1405043406287274014",
+            "1280295562708521001",
+            "810644194498314324",
+            "685644330844815375",
+            "1400879525071556671",
+            "1101771626409889843"
+          ],
+          "pickSequence": [
+            "captain1",
+            "captain2",
+            "captain2",
+            "captain1",
+            "captain1"
+          ],
+          "pickIndex": 0,
+          "currentCaptain": "1454358891998744706",
+          "threadId": "1538637603400585501",
+          "pickDeadline": 1786910312578,
+          "votes": {
+            "team1": [],
+            "team2": [],
+            "draw": [],
+            "cancel": []
+          },
+          "createdAt": 1786910192577,
+          "cancelReason": "afk_captain"
+        }
+      },
+      "bans": {},
+      "captainBlacklist": {}
+    }
+  }
+}
