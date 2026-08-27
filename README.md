@@ -1,4 +1,4 @@
-# Elo by Anddy v2
+# Elo de Doskuith v2.0
 
 Bot de Discord (discord.js v14) para gestionar colas 4v4 de Haxball con draft, elo, resultados,
 sustituciones y bans. Funciona en cualquier servidor donde se instale (multi-servidor).
